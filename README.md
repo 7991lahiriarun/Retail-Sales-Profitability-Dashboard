@@ -132,4 +132,4 @@ Fulfilment
 ●	Since ship time is uniform across shipping modes, consider whether premium shipping tiers are priced appropriately relative to the service differentiation they actually deliver.
 
 Methodology Note
-Figures are computed directly from the 4,000-row order-level dataset underlying the accompanying Power BI dashboard (retail_sales_dashboard). Margin = profit ÷ sales. Discount bands group orders by the discount field rounded to two decimals to avoid floating-point misclassification. Subcategory and product-level breakdowns apply minimum sample sizes (20 orders and 3 orders respectively) to avoid small-sample distortion.
+Figures are computed directly from the 4,000-row order-level dataset underlying the accompanying dashboard (retail_sales_dashboard). Margin = profit ÷ sales. Discount bands group orders by the discount field rounded to two decimals to avoid floating-point misclassification. Subcategory and product-level breakdowns apply minimum sample sizes (20 orders and 3 orders respectively) to avoid small-sample distortion.
