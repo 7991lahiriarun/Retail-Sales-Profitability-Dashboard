@@ -1,7 +1,7 @@
 # Retail-Sales-Profitability-Dashboard
 
-RETAIL · SALES & PROFITABILITY ANALYTICS
-Retail Sales & Profitability Report
+RETAIL SALES & PROFITABILITY ANALYTICS
+Retail Sales & Profitability Report.
 Sales, Margin, Discounting & Product-Level Performance Analysis
 4,000 orders · Jan 2023 – Dec 2025
 891 customers · 50 states · 499 products
